@@ -4,13 +4,13 @@ year: 2022
 repo: ISEE-Technology__lidar-with-velocity
 url: https://github.com/ISEE-Technology/lidar-with-velocity
 commit: ffc15d1
-paper: Lidar With Velocity: Correcting Moving Objects Point Cloud Distortion From Oscillating Scanning Lidars by Fusion With Camera
+paper: "Lidar With Velocity: Correcting Moving Objects Point Cloud Distortion From Oscillating Scanning Lidars by Fusion With Camera"
 languages: C++
 ros: ROS 1 Melodic
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/apply_demo_patch.py, docker/run_demo.sh, docker/summarize.py, docker/demo.launch, docker/fetch_data.sh
 base_image: ros:melodic-perception-bionic
-gpu_required: no
+gpu_required: "no"
 data: downloaded authors' demo sequence 2020-12-24-17-05-40 (Google Drive data.zip, 724 MB; 180 frames, 6 Livox lidars + camera + pose + precomputed 2D/3D detections)
 demo: headless (Xvfb, no RViz) run of the full fusion velocity estimator + KF tracker + undistortion over all 180 frames, summarising per-object speeds, extent along velocity before/after undistortion and timings
 run_command: docker build -t osrr/isee-technology__lidar-with-velocity:demo . && docker run --rm --name osrr_lwv -e ROS_DOMAIN_ID=261 -v <data>/2020-12-24-17-05-40:/data:ro osrr/isee-technology__lidar-with-velocity:demo
@@ -20,7 +20,7 @@ fixes: build yaml-cpp 0.7.0 from source to match the bundled include/yaml-cpp he
 image_size: 2.55 GB
 build_minutes: 2
 work_minutes: 30
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
