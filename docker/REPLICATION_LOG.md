@@ -137,7 +137,8 @@ Comparison with the paper:
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/RAL/2022/repos/ISEE-Technology__lidar-with-velocity
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/ISEE-Technology__lidar-with-velocity.git
+cd ISEE-Technology__lidar-with-velocity
 docker/fetch_data.sh /data/ecervera/replication_scratch/ISEE-Technology__lidar-with-velocity/data   # 724 MB
 docker build --progress=plain -t osrr/isee-technology__lidar-with-velocity:demo .
 docker run --rm --name osrr_lwv -e ROS_DOMAIN_ID=261 \
