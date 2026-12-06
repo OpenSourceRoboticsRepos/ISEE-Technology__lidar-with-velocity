@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Headless variant of launch/start.launch: no RViz; config path passed as an arg. -->
+<launch>
+    <arg name="config" default="/tmp/lwv_config.yaml"/>
+    <param name="cfig_path" type="string" value="$(arg config)" />
+    <node name="lidar_undistortion" pkg="object_undistort" type="main_ros" output="screen" required="true"/>
+</launch>
